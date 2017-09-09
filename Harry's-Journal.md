@@ -1,1 +1,7 @@
-journal
+## Progress updates
+### Week 1: Friday 9/8
+As Carolyn talked about in her journal entry for this week, we met to construct a tentative timeline for the project. The timeline can be found [here]( https://docs.google.com/a/villanova.edu/spreadsheets/d/1UOqf7NelxqeM8JiEmTxAbQP-iXPd5OJyn4boAqPiz8E/edit?usp=sharing). The timeline includes a list of features that we would like to include in the app. Our plan is to focus on implementing the daily journal and mood tracking functionality and then try implementing the other features as time allows.
+
+I spent the past week learning the basics of Swift from Apple's ebook [*The Swift Programming Language: Swift 3.1 Edition*](https://itunes.apple.com/us/book/the-swift-programming-language-swift-3-1/id881256329?mt=11). I plan to learn the basics of creating iOS apps this weekend by following Apple's [*Start Developing iOS Apps (Swift)*](https://developer.apple.com/library/content/referencelibrary/GettingStarted/DevelopiOSAppsSwift/) guide. I will then work with Carolyn next week to start coding the journal part of the app.
+
+We are still thinking of a name for the app. We are leaning toward using a placeholder name until we can come up with a good name to use.
