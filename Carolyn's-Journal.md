@@ -1,3 +1,6 @@
 ## What a fun journal
 ### Week 1: Friday 9/8
 This week Harry and I were able to meet and construct a tentative timeline for our project, as well as prioritize each feature we want to add. I began designing and planning our number on priority: the journal functionality. I have laid out what the UI should look like, and how that UI will connect to the back-end database of the app.
+
+### Week 2: Friday 9/15
+Just as Harry was busy with other classwork this week, I too was quite busy with work for my other classes. We were able to meet and talk over the app design and what we want to have done by Sprint Review 1. We are on track with our timeline right now and making good progress. I started to code the UI for one of the pages of the journal functionality of our app. I didn't actually have to write any code yet, as creating the UI in XCode is just drag and drop, but code is being generated for that UI and will be linked to the functionality of our app. We're also in the process of creating a color scheme for the app.
