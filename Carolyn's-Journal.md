@@ -7,3 +7,6 @@ Just as Harry was busy with other classwork this week, I too was quite busy with
 
 ### Week 3: 9/23
 This week I was able to push the edits that I made to the code to crate the UI of the page that lists out all journal entries. I made the background an image that I got from a free-to-use photo site, so it looks a lot cooler than a plan background now. I had issues with getting the UI to scale to different screen sizes, and am still working on figuring that out. I was able to make sure the background scales with screen size changes, but can't figure out how to get everything else to scale as well. I'll be working on that next week, along with preparing the sprint review presentation with Harry.
+
+### Week 4: 9/29
+This week Harry and I primarily prepared for our sprint review. Harry added the second page (journal entry page) and I was able to make it so the "New Entry" button on the first page took us to the Journal Entry page and the submit entry page took us back to the main page. After our sprint review, I was able to make it so everything on the pages scales when the screen size changes!!!!! This was super exciting and I'm really happy about it.
