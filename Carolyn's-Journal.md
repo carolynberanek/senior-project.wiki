@@ -10,3 +10,6 @@ This week I was able to push the edits that I made to the code to crate the UI o
 
 ### Week 4: 9/29
 This week Harry and I primarily prepared for our sprint review. Harry added the second page (journal entry page) and I was able to make it so the "New Entry" button on the first page took us to the Journal Entry page and the submit entry page took us back to the main page. After our sprint review, I was able to make it so everything on the pages scales when the screen size changes!!!!! This was super exciting and I'm really happy about it.
+
+###Week 5: 10/6
+Honestly, I haven't done much of anything on our app this week. I've been at a conference most of the week, so I've been busy going to sessions and other events here. I'm going to try to work on the database for our app a bit over fall break.
