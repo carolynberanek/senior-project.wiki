@@ -13,3 +13,6 @@ This week Harry and I primarily prepared for our sprint review. Harry added the 
 
 ### Week 5: 10/6
 Honestly, I haven't done much of anything on our app this week. I've been at a conference most of the week, so I've been busy going to sessions and other events here. I'm going to try to work on the database for our app a bit over fall break.
+
+### Week 6: 10/20
+I worked on starting Core Data and getting the entries to be stored through Core Data! Harry is working on the table view to display the entries once they're stored. We're also going to change the layout of our page that displays past journal entries to have the table view take up the whole page.
