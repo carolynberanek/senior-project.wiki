@@ -16,3 +16,6 @@ Honestly, I haven't done much of anything on our app this week. I've been at a c
 
 ### Week 6: 10/20
 I worked on starting Core Data and getting the entries to be stored through Core Data! Harry is working on the table view to display the entries once they're stored. We're also going to change the layout of our page that displays past journal entries to have the table view take up the whole page.
+
+### Week 7: 10/27
+I continued working on Core Data this week, but honestly didn't make much progress. I was really busy with work for other classes and this project took a backseat for the week.
