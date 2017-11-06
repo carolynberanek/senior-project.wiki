@@ -19,3 +19,6 @@ I worked on starting Core Data and getting the entries to be stored through Core
 
 ### Week 7: 10/27
 I continued working on Core Data this week, but honestly didn't make much progress. I was really busy with work for other classes and this project took a backseat for the week.
+
+### Week 8: 11/3
+This week I got core data working and began the mechanisms to get the app recording entries into the core data store when the save button is pressed. I was also able to make it so the save button closed the journal entry page, and that function is where i will put the save functionality of the journal entry page for core data. I also added a mood slider, which in retrospect wasn't a good way to do mood, so we're going to think of a better way for user to enter their mood that's more intuitive. 
